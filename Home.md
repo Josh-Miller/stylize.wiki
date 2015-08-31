@@ -21,12 +21,14 @@
   - *Delete*: compile templates, compile front-end, refresh page
   - *Change*: compile single template, reload iframe source
 
-### CSS Files (Assume the src css has it's own build workflow so we just watch the compiled source files)
+### CSS Files
+Assume the src css has it's own build workflow so we just watch the compiled source files
   - *New*: refresh css (in all iframes?) - should coencide with a template change 
   - *Delete*: refresh css (in all iframes?) - should coencide with a template change 
   - *Change*: refresh css (in all iframes?)
 
-### JS Files (Assume the src js has it's own build workflow so we just watch the compiled files)
+### JS Files
+Assume the src js has it's own build workflow so we just watch the compiled files
   - *New*: refresh page (in all iframes?) - should coencide with a template change 
   - *Delete*: refresh page (in all iframes?) - should coencide with a template change
   - *Change*: refresh page (in all iframes?)
